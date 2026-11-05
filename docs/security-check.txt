@@ -1,0 +1,10 @@
+PASS — 1. чужой GET задачи → [] (rows=0)
+PASS — 2. чужой PATCH задачи → 0 строк (rows=0)
+PASS — 3. PATCH status напрямую → 42501 (HTTP=403 код=42501)
+PASS — 3b. статус не изменился (status=in_progress)
+PASS — 4. PATCH истории → 0 строк (rows=0)
+PASS — 5. DELETE истории → 0 строк (rows=0)
+PASS — 6. INSERT в историю → 42501 (HTTP=403 код=42501)
+PASS — 7. DELETE объекта с задачами → 23503 (код=409 23503)
+PASS — 8. POST объекта исполнителем → 42501 (HTTP=403 код=42501)
+— СКРИПТ-ТЕСТ ПРАВ: 8/8 passed —

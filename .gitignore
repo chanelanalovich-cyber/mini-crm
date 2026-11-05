@@ -1,0 +1,4 @@
+.env
+app/.env.*
+supabase/.*
+node_modules
